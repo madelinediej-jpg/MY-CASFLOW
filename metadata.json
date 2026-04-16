@@ -1,0 +1,5 @@
+{
+  "name": "FinFlow",
+  "description": "Gestión financiera completa para flujo de caja: ingresos, egresos, análisis mensual y carga de datos desde Excel/PDF.",
+  "requestFramePermissions": []
+}
